@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Q&A: Handling waits · TestHive Academy</title>
+<link rel="icon" href="../assets/img/TestHive_iconmark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/student.css">
+</head>
+<body class="app">
+<div class="rv-strip"><i class="fa-solid fa-triangle-exclamation"></i><b>UNDECIDED</b><span>Calendar sync is undecided (D11). Shown for review only.</span></div>
+<header class="topnav">
+  <div class="nav-in">
+    <a class="brand" href="dashboard.html"><img src="../assets/img/TestHive_iconmark.png" alt="">TestHive Academy</a>
+    <nav class="nav-links collapse" id="mainNav" aria-label="Main">
+      <a class="nav-link" href="dashboard.html"><i class="fa-solid fa-house"></i>Dashboard</a>
+      <a class="nav-link active" href="my-courses.html" aria-current="page"><i class="fa-regular fa-rectangle-list"></i>My Courses</a>
+      <a class="nav-link" href="tasks.html"><i class="fa-solid fa-list-check"></i>My Tasks</a>
+      <a class="nav-link" href="explore.html"><i class="fa-solid fa-magnifying-glass"></i>Explore Courses</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="bellwrap">
+        <button class="iconbtn" type="button" id="bellBtn" aria-label="Notifications" aria-expanded="false" aria-controls="bellMenu"><i class="fa-regular fa-bell"></i><span class="dot" aria-hidden="true"></span></button>
+        <div class="bellmenu" id="bellMenu" hidden>
+          <div class="bm-h"><b>Notifications</b><button type="button" class="linkbtn-sm" data-markall>Mark all as read</button></div>
+          <a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-paperclip"></i></span><div class="t"><b>Locator strategy report is due soon</b><span>Automation Testing · due Fri 13 Nov</span></div><time>2h ago</time></a>
+          <a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-check"></i></span><div class="t"><b>Your quiz was graded: 58%</b><span>Selenium basics quiz</span></div><time>Yesterday</time></a>
+          <a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-comment"></i></span><div class="t"><b>Tunde Adeyemi replied to your question</b><span>Automation Testing</span></div><time>Yesterday</time></a>
+          <a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-rectangle-list"></i></span><div class="t"><b>New lesson: Assertions and reporting</b><span>Automation Testing</span></div><time>Mon</time></a>
+          <div class="bm-f"><a href="notifications.html">View all notifications</a></div>
+        </div>
+      </div>
+      <a class="iconbtn sr-search" href="search.html" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <div class="userwrap">
+        <button class="who" type="button" id="userBtn" aria-label="Account menu" aria-expanded="false" aria-controls="userMenu"><span class="avatar">AO</span><span class="nm">Amaka</span><i class="fa-solid fa-chevron-down" style="font-size:9px"></i></button>
+        <div class="usermenu" id="userMenu" hidden>
+          <div class="um-h"><span class="avatar">AO</span><div><b>Amaka Obi</b><span>amaka.obi@example.com</span></div></div>
+          <a href="profile.html"><i class="fa-regular fa-user"></i>My Profile</a>
+          <a href="help.html"><i class="fa-regular fa-circle-question"></i>Help &amp; Support</a>
+          <div class="um-f"><a href="../sign-in/login.html"><i class="fa-solid fa-arrow-right-from-bracket"></i>Sign out</a></div>
+        </div>
+      </div>
+      <button class="iconbtn nav-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+<main class="dash" id="lv">
+<div class="wrap">
+
+<!-- Class details (ST148, ST153 to ST156) -->
+<div id="vDet" class="lv-view">
+  <p class="crumb"><a href="course.html#live">All live classes</a> / Live Q&amp;A: Handling waits</p>
+  <section class="lv-hero">
+    <div class="lv-hl"><span class="lv-k">Automation Testing · QA Batch 14</span><h1>Live Q&amp;A: Handling waits</h1>
+      <div class="lv-ins"><span class="lv-ta">TA</span>Tunde Adeyemi · Instructor</div>
+      <div class="lv-meta"><span><i class="fa-regular fa-calendar"></i> Sat 14 Nov 2026</span><span><i class="fa-regular fa-clock"></i> 10:00 to 11:30 WAT</span><span><i class="fa-solid fa-video"></i> Zoom</span></div></div>
+    <div class="lv-hr"><span class="lv-st" id="dSt">Starts in 2 days</span><button type="button" class="lv-join" id="dJoin"><i class="fa-solid fa-video"></i> Join session</button><small>Opens 10 minutes before the start</small></div>
+  </section>
+  <div class="lv-grid">
+    <div class="lv-col">
+      <section class="card-th"><h2 class="ph">About this class</h2><p class="as-p m-0">We will go through common waiting problems in Selenium tests and how to fix them. Bring a flaky test from your own practice project if you have one.</p></section>
+      <section class="card-th"><h2 class="ph">Class materials</h2>
+        <div class="lv-mat"><span class="sq"><i class="fa-regular fa-file-lines"></i></span><div class="t"><b>Waits cheat sheet.pdf</b><span>PDF · 240 KB</span></div><a class="btn-th ghost sm xs" href="#" data-demo>Open</a></div>
+        <div class="lv-mat"><span class="sq"><i class="fa-solid fa-link"></i></span><div class="t"><b>Practice repo</b><span>github.com/testhive/waits-lab</span></div><a class="btn-th ghost sm xs" href="#" data-demo>Open</a></div></section>
+    </div>
+    <aside class="lv-col">
+      <section class="card-th"><h2 class="ph">Details</h2><div class="kv"><span>Date</span><b>Sat 14 Nov 2026</b></div><div class="kv"><span>Time</span><b>10:00 to 11:30</b></div><div class="kv"><span>Time zone</span><b>West Africa Time (UTC+1)</b></div><div class="kv"><span>Provider</span><b>Zoom</b></div><div class="kv"><span>Length</span><b>1 h 30 min</b></div></section>
+      <section class="card-th"><h2 class="ph">Before you join</h2>
+        <div class="lv-chk"><span class="sq"><i class="fa-solid fa-check"></i></span><b>Test your microphone</b><i class="fa-solid fa-chevron-right"></i></div>
+        <div class="lv-chk"><span class="sq"><i class="fa-solid fa-check"></i></span><b>Test your camera</b><i class="fa-solid fa-chevron-right"></i></div>
+        <div class="lv-chk"><span class="sq"><i class="fa-solid fa-wifi"></i></span><b>Use a steady connection</b></div></section>
+      <button type="button" class="btn-th ghost sm lv-cal" id="dCal"><i class="fa-regular fa-calendar"></i> Add to calendar</button>
+      <section class="card-th" id="dAtt"></section>
+    </aside>
+  </div>
+  <div class="note-th lv-note"><i class="fa-solid fa-circle-info"></i>Joining a class does not affect your progress or certificate.</div>
+</div>
+
+<!-- Join lobby (ST140, ST146) -->
+<div id="vLobby" class="lv-view" hidden>
+  <div class="lv-lob">
+    <div class="lv-vid"><div class="lv-big">AO</div><p>Camera is off</p><div class="lv-ctl"><button type="button" class="lv-rb" id="lbMicB" aria-label="Microphone"><i class="fa-solid fa-microphone-slash"></i></button><button type="button" class="lv-rb" id="lbCamB" aria-label="Camera"><i class="fa-solid fa-video-slash"></i></button></div></div>
+    <section class="card-th lv-lc"><span class="lv-k2">Automation Testing · QA Batch 14</span><h1>Live Q&amp;A: Handling waits</h1><p class="sub">Tunde Adeyemi · Sat 14 Nov · 10:00 to 11:30 WAT</p><span class="bdg ok" id="lbSt">Starts in 04:12</span>
+      <div class="lv-tg"><span class="sq"><i class="fa-solid fa-microphone"></i></span><div class="t"><b>Microphone</b><span id="lbMicT">Muted when you join</span></div><label class="sw"><input type="checkbox" id="lbMic" aria-label="Microphone on"><i></i></label></div>
+      <div class="lv-tg"><span class="sq"><i class="fa-solid fa-video"></i></span><div class="t"><b>Camera</b><span id="lbCamT">Off when you join</span></div><label class="sw"><input type="checkbox" id="lbCam" aria-label="Camera on"><i></i></label></div>
+      <button type="button" class="btn-th lv-jb" id="lbJoin"><i class="fa-solid fa-video"></i> Join session</button>
+      <p class="lv-sm">Opens in Zoom. Joining a class does not affect your progress or certificate.</p></section>
+  </div>
+</div>
+
+<!-- Live session room (ST144) -->
+<div id="vRoom" class="lv-view" hidden>
+  <div class="lv-rh"><span class="lv-live"><i></i> LIVE</span><b>Live Q&amp;A: Handling waits</b><span class="lv-chip" id="rmT">38:12</span><span class="lv-chip"><i class="fa-solid fa-user-group"></i> 18 in class</span></div>
+  <div class="lv-rg">
+    <div>
+      <div class="lv-stage"><div class="lv-big">TA</div><p>Tunde Adeyemi is presenting</p><div class="lv-self"><span>AO</span></div></div>
+      <div class="lv-tiles"><div><span>CE</span><small>Chidi Eze</small></div><div><span>NB</span><small>Ngozi Bello</small></div><div><span>SA</span><small>Sade Ajayi</small></div><div><span>IO</span><small>Ife Okon</small></div></div>
+      <div class="lv-bar"><button type="button" class="lv-rb" id="rmMic" aria-label="Microphone" aria-pressed="false"><i class="fa-solid fa-microphone-slash"></i></button><button type="button" class="lv-rb" id="rmCam" aria-label="Camera" aria-pressed="false"><i class="fa-solid fa-video-slash"></i></button><button type="button" class="lv-rb" aria-label="Share screen" id="rmShare"><i class="fa-solid fa-arrow-up-from-bracket"></i></button><button type="button" class="lv-rb" id="rmHand" aria-label="Raise hand" aria-pressed="false"><i class="fa-regular fa-flag"></i></button><button type="button" class="lv-rb end" id="rmLeave" aria-label="Leave session"><i class="fa-solid fa-arrow-right-from-bracket"></i></button></div>
+    </div>
+    <section class="card-th lv-pp"><h2 class="ph">In this class (18)</h2>
+      <div class="lv-p"><span class="sq"><i class="fa-regular fa-user"></i></span><div class="t"><b>Tunde Adeyemi</b><span>Instructor</span></div><i class="fa-solid fa-microphone"></i></div>
+      <div class="lv-p"><span class="sq"><i class="fa-regular fa-user"></i></span><div class="t"><b>Chidi Eze</b><span>Learner</span></div><i class="fa-solid fa-microphone"></i></div>
+      <div class="lv-p"><span class="sq"><i class="fa-regular fa-user"></i></span><div class="t"><b>Ngozi Bello</b><span>Learner</span></div><i class="fa-solid fa-microphone"></i></div>
+      <div class="lv-p"><span class="sq"><i class="fa-regular fa-user"></i></span><div class="t"><b>Sade Ajayi</b><span>Learner</span></div><i class="fa-solid fa-microphone"></i></div>
+      <div class="lv-p"><span class="sq"><i class="fa-regular fa-user"></i></span><div class="t"><b>Ife Okon</b><span>Learner</span></div><i class="fa-solid fa-microphone"></i></div></section>
+  </div>
+</div>
+
+<!-- Link not available (ST149) -->
+<div id="vNA" class="lv-view" hidden>
+  <section class="card-th lv-na"><div class="empty"><div class="sico info"><i class="fa-solid fa-video"></i></div><h2>The class link is not available yet</h2><p>Your instructor has not added the meeting link. Check again closer to the start time.</p><a class="btn-th sm" href="course.html#live">Back to course</a></div></section>
+</div>
+
+<!-- Calendar sync (ST142, ST145; undecided in the design) -->
+<div id="vSync" class="lv-view" hidden>
+  <div class="lv-sy"><h1>Calendar sync</h1><p class="sub">Add your live classes to the calendar you already use.</p>
+    <section class="card-th lv-sc">
+      <div class="lv-cr"><span class="lv-lg" style="background:#EA4335">G</span><div class="t"><b>Google Calendar</b><span data-s>Not connected</span></div><button type="button" class="btn-th ghost sm xs" data-cal="Google Calendar">Connect</button></div>
+      <div class="lv-cr"><span class="lv-lg" style="background:#0078D4">O</span><div class="t"><b>Outlook</b><span data-s>Not connected</span></div><button type="button" class="btn-th ghost sm xs" data-cal="Outlook">Connect</button></div>
+      <div class="lv-cr"><span class="lv-lg" style="background:#111">A</span><div class="t"><b>Apple Calendar</b><span data-s>Not connected</span></div><button type="button" class="btn-th ghost sm xs" data-cal="Apple Calendar">Connect</button></div>
+    </section>
+    <div class="note-th"><i class="fa-solid fa-circle-info"></i>New classes appear in your calendar. If a time changes, your calendar updates too.</div>
+    <a class="linkbtn" href="live.html" id="syBack"><i class="fa-solid fa-chevron-left"></i> Back to class</a></div>
+</div>
+
+</div>
+</main>
+
+<div class="modal fade" id="mEnd" tabindex="-1" aria-labelledby="mEndT" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header pb-0"><h2 class="modal-title" id="mEndT">This session has ended</h2></div>
+  <div class="modal-body"><p class="m-0">The recording will appear in Session recordings in about 10 minutes.</p></div>
+  <div class="modal-footer pt-0"><button type="button" class="btn-th ghost sm" data-bs-dismiss="modal" id="mEndClose">Close</button><a class="btn-th sm" href="course.html#live">Go to recordings</a></div>
+</div></div></div>
+<div class="toast-th" id="toast" role="status" aria-live="polite" hidden><i class="fa-solid fa-check"></i><span></span></div>
+<script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/student.js"></script>
+
+</body>
+</html>

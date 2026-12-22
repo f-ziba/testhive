@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notifications · TestHive Academy</title>
+<link rel="icon" href="../assets/img/TestHive_iconmark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/student.css">
+</head>
+<body class="app">
+<header class="topnav">
+  <div class="nav-in">
+    <a class="brand" href="dashboard.html"><img src="../assets/img/TestHive_iconmark.png" alt="">TestHive Academy</a>
+    <nav class="nav-links collapse" id="mainNav" aria-label="Main">
+      <a class="nav-link active" href="dashboard.html" aria-current="page"><i class="fa-solid fa-house"></i>Dashboard</a>
+      <a class="nav-link" href="my-courses.html"><i class="fa-regular fa-rectangle-list"></i>My Courses</a>
+      <a class="nav-link" href="tasks.html"><i class="fa-solid fa-list-check"></i>My Tasks</a>
+      <a class="nav-link" href="explore.html"><i class="fa-solid fa-magnifying-glass"></i>Explore Courses</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="bellwrap">
+        <button class="iconbtn" type="button" id="bellBtn" aria-label="Notifications" aria-expanded="false" aria-controls="bellMenu"><i class="fa-regular fa-bell"></i><span class="dot" aria-hidden="true"></span></button>
+        <div class="bellmenu" id="bellMenu" hidden>
+          <div class="bm-h"><b>Notifications</b><button type="button" class="linkbtn-sm" data-markall>Mark all as read</button></div>
+          <a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-paperclip"></i></span><div class="t"><b>Locator strategy report is due soon</b><span>Automation Testing · due Fri 13 Nov</span></div><time>2h ago</time></a>
+          <a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-check"></i></span><div class="t"><b>Your quiz was graded: 58%</b><span>Selenium basics quiz</span></div><time>Yesterday</time></a>
+          <a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-comment"></i></span><div class="t"><b>Tunde Adeyemi replied to your question</b><span>Automation Testing</span></div><time>Yesterday</time></a>
+          <a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-rectangle-list"></i></span><div class="t"><b>New lesson: Assertions and reporting</b><span>Automation Testing</span></div><time>Mon</time></a>
+          <div class="bm-f"><a href="notifications.html">View all notifications</a></div>
+        </div>
+      </div>
+      <a class="iconbtn sr-search" href="search.html" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <div class="userwrap">
+        <button class="who" type="button" id="userBtn" aria-label="Account menu" aria-expanded="false" aria-controls="userMenu"><span class="avatar">AO</span><span class="nm">Amaka</span><i class="fa-solid fa-chevron-down" style="font-size:9px"></i></button>
+        <div class="usermenu" id="userMenu" hidden>
+          <div class="um-h"><span class="avatar">AO</span><div><b>Amaka Obi</b><span>amaka.obi@example.com</span></div></div>
+          <a href="profile.html"><i class="fa-regular fa-user"></i>My Profile</a>
+          <a href="help.html"><i class="fa-regular fa-circle-question"></i>Help &amp; Support</a>
+          <div class="um-f"><a href="../sign-in/login.html"><i class="fa-solid fa-arrow-right-from-bracket"></i>Sign out</a></div>
+        </div>
+      </div>
+      <button class="iconbtn nav-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+<main class="dash">
+<div class="wrap">
+<div id="viewList">
+  <div class="pg-head"><div><h1>Notifications</h1><p class="sub">Updates about your courses, grades and deadlines.</p></div>
+    <div class="acts"><button type="button" class="btn-th ghost sm" data-markall><i class="fa-solid fa-check"></i> Mark all as read</button><a class="btn-th ghost sm" href="#preferences"><i class="fa-solid fa-gear"></i> Preferences</a></div></div>
+  <div class="tabs nt-tabs" role="tablist" aria-label="Filter"><button type="button" role="tab" data-nf="all" class="on" aria-selected="true">All</button><button type="button" role="tab" data-nf="unread" aria-selected="false">Unread</button></div>
+  <section class="card-th nt-card" id="noteList">
+<a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-paperclip"></i></span><div class="t"><b>Locator strategy report is due soon</b><span>Automation Testing · due Fri 13 Nov</span></div><time>2h ago</time></a>
+<a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-check"></i></span><div class="t"><b>Your quiz was graded: 58%</b><span>Selenium basics quiz</span></div><time>Yesterday</time></a>
+<a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-comment"></i></span><div class="t"><b>Tunde Adeyemi replied to your question</b><span>Automation Testing</span></div><time>Yesterday</time></a>
+<a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-rectangle-list"></i></span><div class="t"><b>New lesson: Assertions and reporting</b><span>Automation Testing</span></div><time>Mon</time></a>
+<a class="nt" href="notifications.html"><span class="sq"><i class="fa-solid fa-award"></i></span><div class="t"><b>Certificate ready</b><span>Manual Testing</span></div><time>20 Oct</time></a>
+  </section>
+  <section class="card-th" id="noteEmpty" hidden><div class="empty"><div class="sico info"><i class="fa-regular fa-bell"></i></div><h2>You are all caught up</h2><p>New updates about your courses, grades and deadlines will appear here.</p></div></section>
+</div>
+<div id="viewPrefs" hidden>
+  <div class="pg-head"><div><h1>Notification preferences</h1><p class="sub">Choose how you hear about activity.</p></div>
+    <div class="acts"><button type="button" class="btn-th sm" id="savePrefs"><i class="fa-solid fa-check"></i> <span>Save preferences</span></button></div></div>
+  <section class="card-th"><h2 class="pref-h">Email and in-app</h2>
+<div class="pref"><span class="sq"><i class="fa-solid fa-paperclip"></i></span><div class="t"><b>Assignment due dates</b><span>Reminders 2 days and 1 day before</span></div><label class="sw"><input type="checkbox" aria-label="Assignment due dates" checked><i></i></label></div>
+<div class="pref"><span class="sq"><i class="fa-solid fa-check"></i></span><div class="t"><b>Grades and feedback</b><span>When an assignment or quiz is graded</span></div><label class="sw"><input type="checkbox" aria-label="Grades and feedback" checked><i></i></label></div>
+<div class="pref"><span class="sq"><i class="fa-regular fa-comment"></i></span><div class="t"><b>Replies and messages</b><span>When someone replies to you</span></div><label class="sw"><input type="checkbox" aria-label="Replies and messages" checked><i></i></label></div>
+<div class="pref"><span class="sq"><i class="fa-regular fa-rectangle-list"></i></span><div class="t"><b>New course content</b><span>New lessons in your courses</span></div><label class="sw"><input type="checkbox" aria-label="New course content"><i></i></label></div>
+<div class="pref"><span class="sq"><i class="fa-regular fa-envelope"></i></span><div class="t"><b>Send me emails too</b><span>Same updates, by email</span></div><label class="sw"><input type="checkbox" aria-label="Send me emails too" checked><i></i></label></div>
+  </section>
+</div>
+</div>
+</main>
+<script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/student.js"></script>
+</body>
+</html>

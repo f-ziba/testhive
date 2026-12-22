@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard: no courses · TestHive Academy</title>
+<link rel="icon" href="../assets/img/TestHive_iconmark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/student.css">
+</head>
+<body class="app">
+<header class="topnav">
+  <div class="nav-in">
+    <a class="brand" href="dashboard.html"><img src="../assets/img/TestHive_iconmark.png" alt="">TestHive Academy</a>
+    <nav class="nav-links collapse" id="mainNav" aria-label="Main">
+      <a class="nav-link active" href="dashboard.html" aria-current="page"><i class="fa-solid fa-house"></i>Dashboard</a>
+      <a class="nav-link" href="my-courses.html"><i class="fa-regular fa-rectangle-list"></i>My Courses</a>
+      <a class="nav-link" href="tasks.html"><i class="fa-solid fa-list-check"></i>My Tasks</a>
+      <a class="nav-link" href="explore.html"><i class="fa-solid fa-magnifying-glass"></i>Explore Courses</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="bellwrap">
+        <button class="iconbtn" type="button" id="bellBtn" aria-label="Notifications" aria-expanded="false" aria-controls="bellMenu"><i class="fa-regular fa-bell"></i><span class="dot" aria-hidden="true"></span></button>
+        <div class="bellmenu" id="bellMenu" hidden>
+          <div class="bm-h"><b>Notifications</b><button type="button" class="linkbtn-sm" data-markall>Mark all as read</button></div>
+          <a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-paperclip"></i></span><div class="t"><b>Locator strategy report is due soon</b><span>Automation Testing · due Fri 13 Nov</span></div><time>2h ago</time></a>
+          <a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-check"></i></span><div class="t"><b>Your quiz was graded: 58%</b><span>Selenium basics quiz</span></div><time>Yesterday</time></a>
+          <a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-comment"></i></span><div class="t"><b>Tunde Adeyemi replied to your question</b><span>Automation Testing</span></div><time>Yesterday</time></a>
+          <a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-rectangle-list"></i></span><div class="t"><b>New lesson: Assertions and reporting</b><span>Automation Testing</span></div><time>Mon</time></a>
+          <div class="bm-f"><a href="notifications.html">View all notifications</a></div>
+        </div>
+      </div>
+      <a class="iconbtn sr-search" href="search.html" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <div class="userwrap">
+        <button class="who" type="button" id="userBtn" aria-label="Account menu" aria-expanded="false" aria-controls="userMenu"><span class="avatar">AO</span><span class="nm">Amaka</span><i class="fa-solid fa-chevron-down" style="font-size:9px"></i></button>
+        <div class="usermenu" id="userMenu" hidden>
+          <div class="um-h"><span class="avatar">AO</span><div><b>Amaka Obi</b><span>amaka.obi@example.com</span></div></div>
+          <a href="profile.html"><i class="fa-regular fa-user"></i>My Profile</a>
+          <a href="help.html"><i class="fa-regular fa-circle-question"></i>Help &amp; Support</a>
+          <div class="um-f"><a href="../sign-in/login.html"><i class="fa-solid fa-arrow-right-from-bracket"></i>Sign out</a></div>
+        </div>
+      </div>
+      <button class="iconbtn nav-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+<main class="dash">
+<div class="wrap">
+<h1>Welcome, Amaka</h1>
+<p class="sub">You are not enrolled in a course yet.</p>
+<div class="dash-grid">
+<section class="card-th"><span class="label">Continue learning</span><div class="empty"><div class="sico info"><i class="fa-solid fa-book"></i></div><h2>No course to continue yet</h2><p>Once you are enrolled, your next lesson appears here.</p><div class="acts"><a class="btn-th sm" href="explore.html"><i class="fa-solid fa-magnifying-glass"></i> Explore Courses</a><button class="linkbtn" type="button" data-bs-toggle="modal" data-bs-target="#codeModal"><i class="fa-solid fa-key"></i> Enter an invitation code</button></div></div></section>
+<section class="card-th"><h2 class="mb-2" style="font-size:14px">Upcoming activities</h2><p>Nothing due yet. Assignments and quizzes appear here once you are enrolled.</p></section>
+<section class="card-th"><h2 class="mb-2" style="font-size:14px">My Courses</h2><p>Courses you are enrolled in will be listed here.</p></section>
+<section class="card-th"><h2 class="mb-2" style="font-size:14px">Recent Results</h2><p>No results yet. Scores appear after your first quiz or assignment is graded.</p></section>
+</div>
+</div>
+</main>
+<div class="modal fade" id="codeModal" tabindex="-1" aria-labelledby="codeTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <form id="codeForm" novalidate>
+      <div class="modal-header pb-0"><h2 class="modal-title" id="codeTitle">Enter invitation code</h2></div>
+      <div class="modal-body">
+        <p class="sub mb-3">Your admin or coordinator gave you a code like QA14-7XK9.</p>
+        <label class="form-label" for="code">Invitation code</label>
+        <div class="field"><i class="fa-solid fa-key lead"></i><input class="form-control" id="code" type="text" placeholder="QA14-7XK9" autocomplete="off" autocapitalize="characters"><div class="invalid-feedback" id="codeErr" hidden>This code is not valid or has expired. Check it or ask your admin.</div></div>
+      </div>
+      <div class="modal-footer pt-0"><button type="button" class="btn-th ghost sm" data-bs-dismiss="modal">Cancel</button><button type="submit" class="btn-th sm" id="joinBtn" disabled>Join cohort</button></div>
+    </form>
+  </div></div>
+</div>
+<script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/student.js"></script>
+</body>
+</html>

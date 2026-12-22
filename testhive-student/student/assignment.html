@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Locator strategy report · TestHive Academy</title>
+<link rel="icon" href="../assets/img/TestHive_iconmark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/student.css">
+</head>
+<body class="app">
+<header class="topnav">
+  <div class="nav-in">
+    <a class="brand" href="dashboard.html"><img src="../assets/img/TestHive_iconmark.png" alt="">TestHive Academy</a>
+    <nav class="nav-links collapse" id="mainNav" aria-label="Main">
+      <a class="nav-link" href="dashboard.html"><i class="fa-solid fa-house"></i>Dashboard</a>
+      <a class="nav-link" href="my-courses.html"><i class="fa-regular fa-rectangle-list"></i>My Courses</a>
+      <a class="nav-link active" href="tasks.html" aria-current="page"><i class="fa-solid fa-list-check"></i>My Tasks</a>
+      <a class="nav-link" href="explore.html"><i class="fa-solid fa-magnifying-glass"></i>Explore Courses</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="bellwrap">
+        <button class="iconbtn" type="button" id="bellBtn" aria-label="Notifications" aria-expanded="false" aria-controls="bellMenu"><i class="fa-regular fa-bell"></i><span class="dot" aria-hidden="true"></span></button>
+        <div class="bellmenu" id="bellMenu" hidden>
+          <div class="bm-h"><b>Notifications</b><button type="button" class="linkbtn-sm" data-markall>Mark all as read</button></div>
+          <a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-paperclip"></i></span><div class="t"><b>Locator strategy report is due soon</b><span>Automation Testing · due Fri 13 Nov</span></div><time>2h ago</time></a>
+          <a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-check"></i></span><div class="t"><b>Your quiz was graded: 58%</b><span>Selenium basics quiz</span></div><time>Yesterday</time></a>
+          <a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-comment"></i></span><div class="t"><b>Tunde Adeyemi replied to your question</b><span>Automation Testing</span></div><time>Yesterday</time></a>
+          <a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-rectangle-list"></i></span><div class="t"><b>New lesson: Assertions and reporting</b><span>Automation Testing</span></div><time>Mon</time></a>
+          <div class="bm-f"><a href="notifications.html">View all notifications</a></div>
+        </div>
+      </div>
+      <a class="iconbtn sr-search" href="search.html" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <div class="userwrap">
+        <button class="who" type="button" id="userBtn" aria-label="Account menu" aria-expanded="false" aria-controls="userMenu"><span class="avatar">AO</span><span class="nm">Amaka</span><i class="fa-solid fa-chevron-down" style="font-size:9px"></i></button>
+        <div class="usermenu" id="userMenu" hidden>
+          <div class="um-h"><span class="avatar">AO</span><div><b>Amaka Obi</b><span>amaka.obi@example.com</span></div></div>
+          <a href="profile.html"><i class="fa-regular fa-user"></i>My Profile</a>
+          <a href="help.html"><i class="fa-regular fa-circle-question"></i>Help &amp; Support</a>
+          <div class="um-f"><a href="../sign-in/login.html"><i class="fa-solid fa-arrow-right-from-bracket"></i>Sign out</a></div>
+        </div>
+      </div>
+      <button class="iconbtn nav-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+<main class="dash" id="as">
+<div class="wrap">
+  <p class="crumb"><a href="tasks.html">Assignments</a> / Locator strategy report</p>
+  <div class="as-hd"><div><h1>Locator strategy report</h1><p class="sub">Automation Testing · Selenium</p></div><span class="bdg warn" id="asBadge">Due Fri 13 Nov, 17:00</span></div>
+  <div class="as-grid">
+    <div class="as-l">
+      <section class="card-th as-card"><h2 class="ph">Instructions</h2><p class="as-p">Compare ID, CSS and XPath locators on the practice site. Explain which you would choose for five elements and why. Submit a report of 500 to 800 words.</p><span class="label">Accepted formats</span><div class="as-fmt"><span>Text entry</span><span>PDF or DOCX, up to 10 MB</span><span>Link</span></div></section>
+      <section class="card-th as-card" id="asCard" aria-live="polite"></section>
+    </div>
+    <aside class="as-r">
+      <section class="card-th"><h2 class="ph">Details</h2><div class="kv"><span>Max score</span><b>20</b></div><div class="kv"><span>Due</span><b>Fri 13 Nov, 17:00</b></div><div class="kv"><span>Late policy</span><b>Accepted with penalty</b></div><div class="kv"><span>Resubmission</span><b>Allowed once</b></div></section>
+      <section class="card-th"><h2 class="ph">Rubric</h2><div class="kv"><span>Accuracy</span><b>8</b></div><div class="kv"><span>Reasoning</span><b>8</b></div><div class="kv"><span>Clarity</span><b>4</b></div></section>
+    </aside>
+  </div>
+</div>
+</main>
+<input type="file" id="asFile" accept=".pdf,.docx" hidden>
+
+<div class="modal fade" id="mConfirm" tabindex="-1" aria-labelledby="mConfT" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header pb-0"><h2 class="modal-title" id="mConfT">Submit your report?</h2></div>
+  <div class="modal-body"><p class="m-0">Your instructor will see this version. You can resubmit once.</p></div>
+  <div class="modal-footer pt-0"><button type="button" class="btn-th ghost sm" data-bs-dismiss="modal">Keep editing</button><button type="button" class="btn-th sm" id="mConfYes"><i class="fa-regular fa-paper-plane"></i> Submit</button></div>
+</div></div></div>
+<div class="modal fade" id="mDel" tabindex="-1" aria-labelledby="mDelT" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header pb-0"><h2 class="modal-title" id="mDelT">Delete this draft?</h2></div>
+  <div class="modal-body"><p class="m-0">Your unsubmitted text will be removed. This cannot be undone.</p></div>
+  <div class="modal-footer pt-0"><button type="button" class="btn-th ghost sm" data-bs-dismiss="modal">Cancel</button><button type="button" class="btn-th sm danger" id="mDelYes"><i class="fa-regular fa-trash-can"></i> Delete draft</button></div>
+</div></div></div>
+<div class="modal fade" id="mRem" tabindex="-1" aria-labelledby="mRemT" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header pb-0"><h2 class="modal-title" id="mRemT">Remove this file?</h2></div>
+  <div class="modal-body"><p class="m-0"><span id="mRemN">locator-report.pdf</span> is removed from your submission. You can upload it again before the due date.</p></div>
+  <div class="modal-footer pt-0"><button type="button" class="btn-th ghost sm" data-bs-dismiss="modal">Keep file</button><button type="button" class="btn-th sm danger" id="mRemYes"><i class="fa-regular fa-trash-can"></i> Remove file</button></div>
+</div></div></div>
+<div class="toast-th" id="toast" role="status" aria-live="polite" hidden><i class="fa-solid fa-check"></i><span></span></div>
+<script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/student.js"></script>
+
+</body>
+</html>

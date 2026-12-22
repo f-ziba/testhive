@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Tasks · TestHive Academy</title>
+<link rel="icon" href="../assets/img/TestHive_iconmark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/student.css">
+</head>
+<body class="app">
+<header class="topnav">
+  <div class="nav-in">
+    <a class="brand" href="dashboard.html"><img src="../assets/img/TestHive_iconmark.png" alt="">TestHive Academy</a>
+    <nav class="nav-links collapse" id="mainNav" aria-label="Main">
+      <a class="nav-link" href="dashboard.html"><i class="fa-solid fa-house"></i>Dashboard</a>
+      <a class="nav-link" href="my-courses.html"><i class="fa-regular fa-rectangle-list"></i>My Courses</a>
+      <a class="nav-link active" href="tasks.html" aria-current="page"><i class="fa-solid fa-list-check"></i>My Tasks</a>
+      <a class="nav-link" href="explore.html"><i class="fa-solid fa-magnifying-glass"></i>Explore Courses</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="bellwrap">
+        <button class="iconbtn" type="button" id="bellBtn" aria-label="Notifications" aria-expanded="false" aria-controls="bellMenu"><i class="fa-regular fa-bell"></i><span class="dot" aria-hidden="true"></span></button>
+        <div class="bellmenu" id="bellMenu" hidden>
+          <div class="bm-h"><b>Notifications</b><button type="button" class="linkbtn-sm" data-markall>Mark all as read</button></div>
+          <a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-paperclip"></i></span><div class="t"><b>Locator strategy report is due soon</b><span>Automation Testing · due Fri 13 Nov</span></div><time>2h ago</time></a>
+          <a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-check"></i></span><div class="t"><b>Your quiz was graded: 58%</b><span>Selenium basics quiz</span></div><time>Yesterday</time></a>
+          <a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-comment"></i></span><div class="t"><b>Tunde Adeyemi replied to your question</b><span>Automation Testing</span></div><time>Yesterday</time></a>
+          <a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-rectangle-list"></i></span><div class="t"><b>New lesson: Assertions and reporting</b><span>Automation Testing</span></div><time>Mon</time></a>
+          <div class="bm-f"><a href="notifications.html">View all notifications</a></div>
+        </div>
+      </div>
+      <a class="iconbtn sr-search" href="search.html" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <div class="userwrap">
+        <button class="who" type="button" id="userBtn" aria-label="Account menu" aria-expanded="false" aria-controls="userMenu"><span class="avatar">AO</span><span class="nm">Amaka</span><i class="fa-solid fa-chevron-down" style="font-size:9px"></i></button>
+        <div class="usermenu" id="userMenu" hidden>
+          <div class="um-h"><span class="avatar">AO</span><div><b>Amaka Obi</b><span>amaka.obi@example.com</span></div></div>
+          <a href="profile.html"><i class="fa-regular fa-user"></i>My Profile</a>
+          <a href="help.html"><i class="fa-regular fa-circle-question"></i>Help &amp; Support</a>
+          <div class="um-f"><a href="../sign-in/login.html"><i class="fa-solid fa-arrow-right-from-bracket"></i>Sign out</a></div>
+        </div>
+      </div>
+      <button class="iconbtn nav-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+<main class="dash" id="tk">
+<div class="wrap">
+
+<div id="vList" class="tk-view">
+  <div class="pg-head"><div><h1>My Tasks</h1><p class="sub">Assignments and quizzes across all your courses.</p></div><div class="acts"><button type="button" class="btn-th ghost sm" id="toCal"><i class="fa-regular fa-calendar"></i> Calendar view</button></div></div>
+  <div class="tabs" id="tkTabs" role="tablist" aria-label="Task status"><button type="button" role="tab" data-t="todo" class="on" aria-selected="true">To do (4)</button><button type="button" role="tab" data-t="sub" aria-selected="false">Submitted (2)</button><button type="button" role="tab" data-t="done" aria-selected="false">Completed (4)</button></div>
+  <div class="chips tk-chips" id="tkChips"><button type="button" class="chip on" data-c="all">All courses</button><button type="button" class="chip" data-c="Automation Testing">Automation Testing</button><button type="button" class="chip" data-c="Manual Testing">Manual Testing</button><button type="button" class="chip" data-c="API Testing">API Testing</button></div>
+  <section class="card-th tk-card">
+    <div class="tbl-w"><table class="tbl tk"><thead><tr><th>Task</th><th>Type</th><th>Course</th><th id="tkDueH">Due</th><th>Status</th><th></th></tr></thead><tbody id="tkBody"></tbody></table></div>
+    <div class="empty" id="tkEmpty" hidden><div class="sico info"><i class="fa-solid fa-list-check"></i></div><h2>Nothing here</h2><p>No tasks match this course in this tab.</p></div>
+  </section>
+</div>
+
+<div id="vCal" class="tk-view" hidden>
+  <p class="crumb"><a href="tasks.html" id="calBack">My Tasks</a> / Upcoming work</p>
+  <div class="pg-head"><div><h1>Upcoming work</h1><p class="sub" id="calSub">Due dates for November 2026</p></div>
+    <div class="seg" role="group" aria-label="Calendar view"><button type="button" data-v="month" class="on" aria-pressed="true">Month</button><button type="button" data-v="list" aria-pressed="false">List</button></div></div>
+  <div id="calMonth" class="cal"><div class="cal-h"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div><div class="cal-g" id="calG"></div></div>
+  <section class="card-th tk-card" id="calList" hidden><div class="tbl-w"><table class="tbl tk cl"><thead><tr><th>Due</th><th>Item</th><th>Course</th><th>Status</th></tr></thead><tbody id="clBody"></tbody></table></div></section>
+</div>
+
+</div>
+</main>
+
+<div class="modal fade" id="mDay" tabindex="-1" aria-labelledby="mDayT" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header pb-0"><h2 class="modal-title" id="mDayT">Fri 13 Nov</h2></div>
+  <div class="modal-body"><p class="sub mb-3" id="mDayN">1 item due</p><div id="mDayL"></div></div>
+  <div class="modal-footer pt-0"><button type="button" class="btn-th ghost sm" data-bs-dismiss="modal">Close</button><a class="btn-th sm" id="mDayGo" href="assignment.html"><i class="fa-solid fa-arrow-right"></i> <span>Open assignment</span></a></div>
+</div></div></div>
+<script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/student.js"></script>
+
+</body>
+</html>

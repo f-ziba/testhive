@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Account locked · TestHive Academy</title>
+<link rel="icon" href="../assets/img/TestHive_iconmark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<main class="auth">
+<section class="hero">
+  <a class="brand" href="../sign-in/login.html"><img src="../assets/img/TestHive_iconmark.png" alt="">TestHive Academy</a>
+  <h1>Learn at your own pace. Prove it with a certificate.</h1>
+  <p>Your courses, quizzes and assignments, all in one place.</p>
+  <div class="hero-extra" aria-hidden="true">
+    <div class="stack">
+      <div class="mini c1"><b>Automation Testing</b><small>Module 2 · Lesson 4 of 31</small><div class="bar"><i></i></div></div>
+      <div class="mini c2"><small>Quiz result</small><b>86% · Passed</b><span class="chip">Certificate on track</span></div>
+      <div class="mini c3"><span class="ico"><i class="fa-solid fa-award"></i></span><div><b>Certificate earned</b><br><small>Verify it by ID</small></div></div>
+    </div>
+    <ul class="feat">
+      <li><i class="fa-solid fa-book"></i>Courses, modules and lessons</li>
+      <li><i class="fa-solid fa-check"></i>Quizzes and graded assignments</li>
+      <li><i class="fa-solid fa-award"></i>Downloadable completion certificates</li>
+    </ul>
+  </div>
+  <p class="foot">TestHive branding · demo data · powered by TestHive</p>
+</section>
+<section class="pane">
+<div class="panel" data-views="locked">
+  <div class="status" data-view="locked">
+    <div class="sico bad"><i class="fa-solid fa-lock"></i></div>
+    <h2>Too many sign-in attempts</h2>
+    <p class="sub mt-1">For your security this account is paused for 15 minutes. You can also reset your password now.</p>
+    <a class="btn-th" href="../forgot-password/forgot-password.html"><i class="fa-solid fa-key"></i> Reset password</a>
+    <a class="btn-th ghost" href="login.html">Back to sign in</a>
+    <p class="secure"><i class="fa-solid fa-lock"></i> Secure sign-in · your data stays in your organization</p>
+  </div>
+  <div class="status" data-view="rate-limited" hidden>
+    <div class="sico warn"><i class="fa-solid fa-bolt"></i></div>
+    <h2>Slow down a moment</h2>
+    <p class="sub mt-1">We received too many requests from your device. Try again in 60 seconds.</p>
+    <a class="btn-th ghost" href="login.html">Back</a>
+    <p class="secure"><i class="fa-solid fa-lock"></i> Secure sign-in · your data stays in your organization</p>
+  </div>
+  <div class="status" data-view="secure-account" hidden>
+    <div class="sico bad"><i class="fa-solid fa-shield-halved"></i></div>
+    <h2>Let us secure your account</h2>
+    <p class="sub mt-1">We signed you out everywhere. Choose a new password so only you can get in.</p>
+    <a class="btn-th" href="../forgot-password/set-new-password.html"><i class="fa-solid fa-key"></i> Choose a new password</a>
+    <a class="btn-th ghost" href="mailto:admin@testhive.example"><i class="fa-regular fa-envelope"></i> Contact admin</a>
+    <p class="secure"><i class="fa-solid fa-lock"></i> Secure sign-in · your data stays in your organization</p>
+  </div>
+</div>
+</section>
+</main>
+<script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

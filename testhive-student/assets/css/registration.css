@@ -1,0 +1,4 @@
+/* Registration states: load AFTER style.css */
+.btn-th.busy,.btn-th.busy:disabled{background:#DCE7FA;color:#5B6B8C;border-color:transparent;cursor:progress}
+.is-busy .form-control{color:var(--ink)}
+@media(prefers-reduced-motion:reduce){.fa-spin{animation:none}}

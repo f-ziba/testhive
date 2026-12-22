@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Certificates · TestHive Academy</title>
+<link rel="icon" href="../assets/img/TestHive_iconmark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/student.css">
+</head>
+<body class="app">
+<header class="topnav">
+  <div class="nav-in">
+    <a class="brand" href="dashboard.html"><img src="../assets/img/TestHive_iconmark.png" alt="">TestHive Academy</a>
+    <nav class="nav-links collapse" id="mainNav" aria-label="Main">
+      <a class="nav-link" href="dashboard.html"><i class="fa-solid fa-house"></i>Dashboard</a>
+      <a class="nav-link" href="my-courses.html"><i class="fa-regular fa-rectangle-list"></i>My Courses</a>
+      <a class="nav-link" href="tasks.html"><i class="fa-solid fa-list-check"></i>My Tasks</a>
+      <a class="nav-link" href="explore.html"><i class="fa-solid fa-magnifying-glass"></i>Explore Courses</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="bellwrap">
+        <button class="iconbtn" type="button" id="bellBtn" aria-label="Notifications" aria-expanded="false" aria-controls="bellMenu"><i class="fa-regular fa-bell"></i><span class="dot" aria-hidden="true"></span></button>
+        <div class="bellmenu" id="bellMenu" hidden>
+          <div class="bm-h"><b>Notifications</b><button type="button" class="linkbtn-sm" data-markall>Mark all as read</button></div>
+          <a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-paperclip"></i></span><div class="t"><b>Locator strategy report is due soon</b><span>Automation Testing · due Fri 13 Nov</span></div><time>2h ago</time></a>
+          <a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-check"></i></span><div class="t"><b>Your quiz was graded: 58%</b><span>Selenium basics quiz</span></div><time>Yesterday</time></a>
+          <a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-comment"></i></span><div class="t"><b>Tunde Adeyemi replied to your question</b><span>Automation Testing</span></div><time>Yesterday</time></a>
+          <a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-rectangle-list"></i></span><div class="t"><b>New lesson: Assertions and reporting</b><span>Automation Testing</span></div><time>Mon</time></a>
+          <div class="bm-f"><a href="notifications.html">View all notifications</a></div>
+        </div>
+      </div>
+      <a class="iconbtn sr-search" href="search.html" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <div class="userwrap">
+        <button class="who" type="button" id="userBtn" aria-label="Account menu" aria-expanded="false" aria-controls="userMenu"><span class="avatar">AO</span><span class="nm">Amaka</span><i class="fa-solid fa-chevron-down" style="font-size:9px"></i></button>
+        <div class="usermenu" id="userMenu" hidden>
+          <div class="um-h"><span class="avatar">AO</span><div><b>Amaka Obi</b><span>amaka.obi@example.com</span></div></div>
+          <a href="profile.html"><i class="fa-regular fa-user"></i>My Profile</a>
+          <a href="help.html"><i class="fa-regular fa-circle-question"></i>Help &amp; Support</a>
+          <div class="um-f"><a href="../sign-in/login.html"><i class="fa-solid fa-arrow-right-from-bracket"></i>Sign out</a></div>
+        </div>
+      </div>
+      <button class="iconbtn nav-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+<main class="dash" id="ce">
+<div class="wrap">
+
+<!-- My certificates (ST43) and empty (ST77) -->
+<div id="vList" class="ce-view">
+  <h1>My certificates</h1><p class="sub">Certificates you have earned.</p>
+  <div class="ce-grid">
+    <article class="card-th ce-card">
+      <button type="button" class="ce-thumb" data-go="view" aria-label="Open the Manual Testing certificate"><span class="ce-mini" data-cert="Manual Testing"></span></button>
+      <div class="ce-cap"><div><b>Manual Testing</b><span>Issued 20 Oct 2026</span></div><button type="button" class="btn-th soft sm xs" data-dl><i class="fa-solid fa-download"></i> Download</button></div>
+    </article>
+    <button type="button" class="card-th ce-lock" data-go="not-eligible"><span class="sico"><i class="fa-solid fa-lock"></i></span><b>Automation Testing</b><span>68% complete. Finish required lessons and the capstone to unlock.</span></button>
+  </div>
+</div>
+<div id="vEmpty" class="ce-view" hidden>
+  <h1>My certificates</h1>
+  <section class="card-th ce-empty"><div class="empty"><div class="sico info"><i class="fa-solid fa-award"></i></div><h2>No certificates yet</h2><p>Finish a course and meet its completion rule to earn one.</p><div class="acts"><a class="btn-th sm" href="lesson.html"><i class="fa-regular fa-circle-play"></i> Continue learning</a></div></div></section>
+</div>
+
+<!-- Certificate: view, download, issued (ST44, ST79, ST109) -->
+<div id="vDet" class="ce-view" hidden>
+  <p class="crumb"><a href="certificates.html" data-go="list">Certificates</a> / Manual Testing</p>
+  <div class="pg-head"><div><h1>Manual Testing certificate</h1><p class="sub" id="dSub">Issued 20 Oct 2026 · Certificate ID TH-2026-000418</p></div>
+    <div class="acts"><button type="button" class="btn-th sm" data-dl><i class="fa-solid fa-download"></i> Download PDF</button><button type="button" class="btn-th ghost sm" id="prn"><i class="fa-solid fa-print"></i> Print</button><button type="button" class="btn-th ghost sm" id="shr"><i class="fa-solid fa-share-nodes"></i> Share</button></div></div>
+  <div class="ce-lay"><section class="card-th ce-prev"><div id="dCert" data-cert="Manual Testing"></div></section><aside class="ce-side">
+    <section class="card-th" id="sRec"><h2 class="ph">Completion record</h2><div class="kv"><span>Required lessons</span><b>24 of 24</b></div><div class="kv"><span>Quizzes</span><b>3 of 3 passed</b></div><div class="kv"><span>Assignments</span><b>2 of 2 graded</b></div><div class="kv"><span>Final score</span><b>90%</b></div></section>
+    <div class="note-th" id="sNote"><i class="fa-solid fa-circle-info"></i>Only you can see and download this certificate. No attendance threshold applies.</div>
+    <section class="card-th" id="sShare" hidden><h2 class="ph">Share and verify</h2><span class="label">Verification link</span><div class="ce-link"><i class="fa-solid fa-link"></i><span>testhive.app/verify/TH-2026-000418</span><button type="button" class="btn-th ghost sm xs" data-copy><i class="fa-regular fa-copy"></i> Copy</button></div>
+      <div class="note-th"><i class="fa-solid fa-lock"></i>Your name is locked on this certificate. To correct a mistake, ask your admin.</div>
+      <button type="button" class="btn-th ghost sm block" id="corr"><i class="fa-solid fa-pen"></i> Request a name correction</button></section>
+  </aside></div>
+</div>
+
+<!-- Not eligible yet (ST45) -->
+<div id="vNot" class="ce-view" hidden>
+  <p class="crumb"><a href="certificates.html" data-go="list">Certificates</a> / Automation Testing</p>
+  <h1>Automation Testing certificate</h1><p class="sub">Not available yet</p>
+  <div class="ce-lay ce-lay2"><section class="card-th ce-req">
+    <div class="ban warn"><i class="fa-solid fa-triangle-exclamation"></i><span>You cannot download this certificate until all requirements are met.</span></div>
+    <div class="ce-r"><span class="sq bad"><i class="fa-solid fa-xmark"></i></span><div class="t"><b>Complete all required lessons</b><span>20 of 31</span></div><span class="bdg warn">Not met</span></div>
+    <div class="ce-r"><span class="sq bad"><i class="fa-solid fa-xmark"></i></span><div class="t"><b>Pass every quiz</b><span>1 of 2 passed</span></div><span class="bdg warn">Not met</span></div>
+    <div class="ce-r"><span class="sq bad"><i class="fa-solid fa-xmark"></i></span><div class="t"><b>Submit the capstone project</b><span>Not submitted</span></div><span class="bdg warn">Not met</span></div>
+    <div class="ce-r"><span class="sq bad"><i class="fa-solid fa-xmark"></i></span><div class="t"><b>Minimum final score 70%</b><span>Current 68%</span></div><span class="bdg warn">Not met</span></div>
+    <button type="button" class="btn-th ghost sm block" disabled><i class="fa-solid fa-lock"></i> Certificate locked</button></section>
+    <aside class="card-th ce-why"><span class="label">Why is it locked?</span><p>Your certificate unlocks automatically when the organization's completion rules are met.</p><div class="kv"><span>Threshold rule</span><b>Exactly 70% qualifies</b></div></aside></div>
+</div>
+
+<!-- Confirm your name (ST107, ST108) -->
+<div id="vName" class="ce-view" hidden>
+  <h1>Confirm your name</h1><p class="sub">Your certificate is ready to issue.</p>
+  <section class="card-th ce-name">
+    <div class="ban warn"><i class="fa-solid fa-triangle-exclamation"></i><span>This name will appear on your certificate exactly as written. It cannot be changed after issue.</span></div>
+    <label class="as-lab" for="nmIn">Full name<span style="color:var(--bad)">*</span></label>
+    <input type="text" class="ce-in" id="nmIn" value="Amaka Obi" autocomplete="name">
+    <div class="ban bad" id="nmErr" hidden><i class="fa-solid fa-triangle-exclamation"></i><span>Enter your full name as it should appear.</span></div>
+    <div class="ce-nb"><a class="btn-th ghost sm" href="profile.html"><i class="fa-regular fa-user"></i> Edit profile</a><button type="button" class="btn-th sm" id="issue"><i class="fa-solid fa-award"></i> Issue my certificate</button></div>
+  </section>
+</div>
+
+</div>
+</main>
+
+<div class="modal fade" id="mGen" tabindex="-1" aria-labelledby="mGenT" aria-hidden="true" data-bs-backdrop="static" data-bs-keyboard="false"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header pb-0"><h2 class="modal-title" id="mGenT">Preparing your certificate</h2></div>
+  <div class="modal-body"><div class="prog"><i id="genBar" style="width:40%"></i></div><p class="m-0 mt-3 sub">This takes a few seconds.</p></div>
+</div></div></div>
+<div class="modal fade" id="mFail" tabindex="-1" aria-labelledby="mFailT" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header pb-0"><h2 class="modal-title" id="mFailT">We could not create the PDF</h2></div>
+  <div class="modal-body"><p class="m-0">Nothing was lost. Try again in a moment.</p></div>
+  <div class="modal-footer pt-0"><button type="button" class="btn-th ghost sm" data-bs-dismiss="modal">Close</button><button type="button" class="btn-th sm" id="failRetry"><i class="fa-solid fa-rotate"></i> Try again</button></div>
+</div></div></div>
+<div class="modal fade" id="mShare" tabindex="-1" aria-labelledby="mShareT" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header pb-0"><h2 class="modal-title" id="mShareT">Share your certificate</h2></div>
+  <div class="modal-body"><p class="sub mb-3">Anyone with the link can verify it.</p><span class="label">Verification link</span><div class="ce-link"><i class="fa-solid fa-link"></i><span>testhive.app/verify/TH-2026-000418</span><button type="button" class="btn-th ghost sm xs" data-copy><i class="fa-regular fa-copy"></i> Copy</button></div>
+    <a class="btn-th sm mt-3" id="mailB" href="mailto:?subject=My%20TestHive%20certificate&amp;body=https%3A%2F%2Ftesthive.app%2Fverify%2FTH-2026-000418"><i class="fa-regular fa-envelope"></i> Send by email</a></div>
+  <div class="modal-footer pt-0"><button type="button" class="btn-th ghost sm" data-bs-dismiss="modal">Close</button></div>
+</div></div></div>
+<div class="toast-th" id="toast" role="status" aria-live="polite" hidden><i class="fa-solid fa-check"></i><span></span></div>
+<script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/student.js"></script>
+
+</body>
+</html>

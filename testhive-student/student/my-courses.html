@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Courses · TestHive Academy</title>
+<link rel="icon" href="../assets/img/TestHive_iconmark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/student.css">
+</head>
+<body class="app">
+<header class="topnav">
+  <div class="nav-in">
+    <a class="brand" href="dashboard.html"><img src="../assets/img/TestHive_iconmark.png" alt="">TestHive Academy</a>
+    <nav class="nav-links collapse" id="mainNav" aria-label="Main">
+      <a class="nav-link" href="dashboard.html"><i class="fa-solid fa-house"></i>Dashboard</a>
+      <a class="nav-link active" href="my-courses.html" aria-current="page"><i class="fa-regular fa-rectangle-list"></i>My Courses</a>
+      <a class="nav-link" href="tasks.html"><i class="fa-solid fa-list-check"></i>My Tasks</a>
+      <a class="nav-link" href="explore.html"><i class="fa-solid fa-magnifying-glass"></i>Explore Courses</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="bellwrap">
+        <button class="iconbtn" type="button" id="bellBtn" aria-label="Notifications" aria-expanded="false" aria-controls="bellMenu"><i class="fa-regular fa-bell"></i><span class="dot" aria-hidden="true"></span></button>
+        <div class="bellmenu" id="bellMenu" hidden>
+          <div class="bm-h"><b>Notifications</b><button type="button" class="linkbtn-sm" data-markall>Mark all as read</button></div>
+          <a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-paperclip"></i></span><div class="t"><b>Locator strategy report is due soon</b><span>Automation Testing · due Fri 13 Nov</span></div><time>2h ago</time></a>
+          <a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-check"></i></span><div class="t"><b>Your quiz was graded: 58%</b><span>Selenium basics quiz</span></div><time>Yesterday</time></a>
+          <a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-comment"></i></span><div class="t"><b>Tunde Adeyemi replied to your question</b><span>Automation Testing</span></div><time>Yesterday</time></a>
+          <a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-rectangle-list"></i></span><div class="t"><b>New lesson: Assertions and reporting</b><span>Automation Testing</span></div><time>Mon</time></a>
+          <div class="bm-f"><a href="notifications.html">View all notifications</a></div>
+        </div>
+      </div>
+      <a class="iconbtn sr-search" href="search.html" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <div class="userwrap">
+        <button class="who" type="button" id="userBtn" aria-label="Account menu" aria-expanded="false" aria-controls="userMenu"><span class="avatar">AO</span><span class="nm">Amaka</span><i class="fa-solid fa-chevron-down" style="font-size:9px"></i></button>
+        <div class="usermenu" id="userMenu" hidden>
+          <div class="um-h"><span class="avatar">AO</span><div><b>Amaka Obi</b><span>amaka.obi@example.com</span></div></div>
+          <a href="profile.html"><i class="fa-regular fa-user"></i>My Profile</a>
+          <a href="help.html"><i class="fa-regular fa-circle-question"></i>Help &amp; Support</a>
+          <div class="um-f"><a href="../sign-in/login.html"><i class="fa-solid fa-arrow-right-from-bracket"></i>Sign out</a></div>
+        </div>
+      </div>
+      <button class="iconbtn nav-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+<main class="dash" id="mcPage">
+<div class="wrap">
+<h1>My Courses</h1>
+<p class="sub">Courses you are enrolled in.</p>
+<div id="mcList">
+  <div class="mc-tools">
+    <div class="field ic mc-search"><i class="fa-solid fa-magnifying-glass lead"></i><input class="form-control" id="mcQ" type="search" placeholder="Search my courses" aria-label="Search my courses"></div>
+    <div class="chips" id="mcChips"><button type="button" class="chip on" data-cat="all">All categories</button><button type="button" class="chip" data-cat="QA Testing">QA Testing</button><button type="button" class="chip" data-cat="Automation">Automation</button><button type="button" class="chip" data-cat="Performance">Performance</button></div>
+    <label class="hide-done"><span class="sw"><input type="checkbox" id="mcHide"><i></i></span> Hide completed</label>
+  </div>
+  <div class="tabs mc-tabs" role="tablist" aria-label="Course status"><button type="button" role="tab" data-st="all" class="on" aria-selected="true">All (4)</button><button type="button" role="tab" data-st="progress" aria-selected="false">In progress (2)</button><button type="button" role="tab" data-st="notstarted" aria-selected="false">Not started (1)</button><button type="button" role="tab" data-st="done" aria-selected="false">Completed (1)</button></div>
+  <div class="cgrid" id="mcGrid">
+<article class="card-th cc" data-status="progress" data-cat="Automation" data-text="automation testing tunde adeyemi">
+  <div class="im"><svg class="thumb" viewBox="0 0 128 92" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><rect width="128" height="92" fill="#D5E4FA"/><rect x="24" y="12" width="80" height="52" rx="5" fill="#0B1F4D"/><rect x="29" y="17" width="70" height="42" rx="3" fill="#12296A"/><rect x="34" y="23" width="26" height="3" rx="1.5" fill="#3FB0F7"/><rect x="34" y="30" width="40" height="3" rx="1.5" fill="#7FD1A0"/><rect x="34" y="37" width="30" height="3" rx="1.5" fill="#F2B45A"/><rect x="34" y="44" width="22" height="3" rx="1.5" fill="#3FB0F7"/><path d="M16 68h96l-7 9H23z" fill="#0B1F4D"/><circle cx="100" cy="62" r="9" fill="#12A66F"/><path d="M95.5 62l3 3 5-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="cb"><div class="meta"><span class="bdg info">Automation</span><span class="bdg info">In progress</span></div>
+  <h3>Automation Testing</h3><p class="by">Tunde Adeyemi · 5 modules · 31 lessons</p>
+  <div class="prog"><i style="width:64%"></i></div>
+  <div class="pr"><b>64% complete</b><span>Active today</span></div>
+  <div class="acts"><a class="btn-th sm " href="lesson.html"><i class="fa-regular fa-circle-play"></i> Continue Learning</a><a class="btn-th ghost sm" href="course.html">View Details</a></div></div>
+</article>
+<article class="card-th cc" data-status="progress" data-cat="QA Testing" data-text="api testing ngozi eze">
+  <div class="im"><div class="thumb sky" aria-hidden="true"><i class="fa-solid fa-link"></i></div></div>
+  <div class="cb"><div class="meta"><span class="bdg info">QA Testing</span><span class="bdg info">In progress</span></div>
+  <h3>API Testing</h3><p class="by">Ngozi Eze · 4 modules · 20 lessons</p>
+  <div class="prog"><i style="width:38%"></i></div>
+  <div class="pr"><b>38% complete</b><span>Active 3 days ago</span></div>
+  <div class="acts"><a class="btn-th sm " href="lesson.html"><i class="fa-regular fa-circle-play"></i> Continue Learning</a><a class="btn-th ghost sm" href="course.html">View Details</a></div></div>
+</article>
+<article class="card-th cc" data-status="notstarted" data-cat="Performance" data-text="performance testing ngozi eze">
+  <div class="im"><div class="thumb navy" aria-hidden="true"><i class="fa-solid fa-gauge-high"></i></div></div>
+  <div class="cb"><div class="meta"><span class="bdg info">Performance</span><span class="bdg plain">Not started</span></div>
+  <h3>Performance Testing</h3><p class="by">Ngozi Eze · 4 modules · 18 lessons</p>
+  <div class="prog"><i style="width:0%"></i></div>
+  <div class="pr"><b>0% complete</b><span>Not started</span></div>
+  <div class="acts"><a class="btn-th sm " href="lesson.html"><i class="fa-regular fa-circle-play"></i> Start Course</a><a class="btn-th ghost sm" href="course.html">View Details</a></div></div>
+</article>
+<article class="card-th cc" data-status="done" data-cat="QA Testing" data-text="manual testing tunde adeyemi">
+  <div class="im"><svg class="thumb" viewBox="0 0 128 92" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><rect width="128" height="92" fill="#CFE0FA"/><rect x="30" y="-4" width="64" height="100" rx="4" fill="#fff"/><rect x="38" y="12" width="9" height="9" rx="2" fill="#0E5FE3"/><rect x="52" y="14" width="30" height="4" rx="2" fill="#B9C6E3"/><rect x="38" y="30" width="9" height="9" rx="2" fill="#0E5FE3"/><rect x="52" y="32" width="24" height="4" rx="2" fill="#B9C6E3"/><rect x="38" y="48" width="9" height="9" rx="2" fill="#0E5FE3"/><rect x="52" y="50" width="28" height="4" rx="2" fill="#B9C6E3"/><rect x="38" y="66" width="9" height="9" rx="2" fill="#fff" stroke="#9AA8C9" stroke-width="1.5"/><ellipse cx="108" cy="40" rx="9" ry="11" fill="#D9362B"/><path d="M99 33l-7-5M99 41h-8M99 49l-7 5M117 33l7-5M117 41h8M117 49l7 5" stroke="#8E1F18" stroke-width="2" stroke-linecap="round"/></svg></div>
+  <div class="cb"><div class="meta"><span class="bdg info">QA Testing</span><span class="bdg ok">Completed</span></div>
+  <h3>Manual Testing</h3><p class="by">Tunde Adeyemi · 5 modules · 24 lessons</p>
+  <div class="prog ok"><i style="width:100%"></i></div>
+  <div class="pr"><b>100% complete</b><span>Finished 20 Oct</span></div>
+  <div class="acts"><a class="btn-th sm soft" href="course.html#completed">View Course</a><a class="btn-th ghost sm" href="course.html">View Details</a></div></div>
+</article>
+  </div>
+  <section class="card-th" id="mcEmpty" hidden><div class="empty"><div class="sico info"><i class="fa-solid fa-book"></i></div><h2 id="mcEmptyT">Nothing here yet</h2><p id="mcEmptyP">Courses you have not started appear here.</p><div class="acts"><button type="button" class="linkbtn" id="mcEmptyB">See in progress</button><a class="btn-th sm" id="mcEmptyE" href="explore.html" hidden><i class="fa-solid fa-magnifying-glass"></i> Explore Courses</a></div></div></section>
+</div>
+<section class="card-th" id="mcNone" hidden><div class="empty"><div class="sico info"><i class="fa-solid fa-book"></i></div><h2>You are not enrolled in any course yet</h2><p>When you are enrolled, your courses appear here with your progress.</p><div class="acts"><a class="btn-th sm" href="explore.html"><i class="fa-solid fa-magnifying-glass"></i> Explore Courses</a><button type="button" class="linkbtn" data-bs-toggle="modal" data-bs-target="#codeModal"><i class="fa-solid fa-key"></i> Enter an invitation code</button></div></div></section>
+</div>
+</main>
+<div class="modal fade" id="codeModal" data-next="my-courses.html" tabindex="-1" aria-labelledby="codeTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <form id="codeForm" novalidate>
+      <div class="modal-header pb-0"><h2 class="modal-title" id="codeTitle">Enter invitation code</h2></div>
+      <div class="modal-body">
+        <p class="sub mb-3">Your admin or coordinator gave you a code like QA14-7XK9.</p>
+        <label class="form-label" for="code">Invitation code</label>
+        <div class="field"><i class="fa-solid fa-key lead"></i><input class="form-control" id="code" type="text" placeholder="QA14-7XK9" autocomplete="off" autocapitalize="characters"><div class="invalid-feedback" id="codeErr" hidden>This code is not valid or has expired. Check it or ask your admin.</div></div>
+      </div>
+      <div class="modal-footer pt-0"><button type="button" class="btn-th ghost sm" data-bs-dismiss="modal">Cancel</button><button type="submit" class="btn-th sm" id="joinBtn" disabled>Join cohort</button></div>
+    </form>
+  </div></div>
+</div>
+
+<script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/student.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creating your account · TestHive Academy</title>
+<link rel="icon" href="../assets/img/TestHive_iconmark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/registration.css">
+</head>
+<body>
+<main class="auth">
+<section class="hero">
+  <a class="brand" href="../sign-in/login.html"><img src="../assets/img/TestHive_iconmark.png" alt="">TestHive Academy</a>
+  <h1>Learn at your own pace. Prove it with a certificate.</h1>
+  <p>Your courses, quizzes and assignments, all in one place.</p>
+  <div class="hero-extra" aria-hidden="true">
+    <div class="stack">
+      <div class="mini c1"><b>Automation Testing</b><small>Module 2 · Lesson 4 of 31</small><div class="bar"><i></i></div></div>
+      <div class="mini c2"><small>Quiz result</small><b>86% · Passed</b><span class="chip">Certificate on track</span></div>
+      <div class="mini c3"><span class="ico"><i class="fa-solid fa-award"></i></span><div><b>Certificate earned</b><br><small>Verify it by ID</small></div></div>
+    </div>
+    <ul class="feat">
+      <li><i class="fa-solid fa-book"></i>Courses, modules and lessons</li>
+      <li><i class="fa-solid fa-check"></i>Quizzes and graded assignments</li>
+      <li><i class="fa-solid fa-award"></i>Downloadable completion certificates</li>
+    </ul>
+  </div>
+  <p class="foot">TestHive branding · demo data · powered by TestHive</p>
+</section>
+<section class="pane">
+<div class="panel">
+  <h2>Create your account</h2>
+  <p class="sub">Join TestHive Academy to start learning.</p>
+  <form id="submittingForm" class="is-busy" data-redirect="check-inbox.html?email=amaka.obi%40example.com" data-delay="2500" aria-busy="true" novalidate>
+    <div class="mb-3">
+      <label class="form-label" for="name">Full name*</label>
+      <div class="field"><i class="fa-solid fa-user lead"></i><input class="form-control" id="name" name="name" type="text" placeholder="Amaka Obi" value="Amaka Obi" readonly autocomplete="name"><div class="invalid-feedback">Enter your full name.</div></div>
+    </div>
+    <div class="mb-3">
+      <label class="form-label" for="email">Email*</label>
+      <div class="field"><i class="fa-solid fa-envelope lead"></i><input class="form-control" id="email" name="email" type="email" placeholder="amaka.obi@example.com" value="amaka.obi@example.com" readonly autocomplete="email"><div class="invalid-feedback">Enter a full email address.</div></div>
+    </div>
+    <div class="mb-3">
+      <label class="form-label" for="password">Password</label>
+      <div class="field has-eye"><i class="fa-solid fa-lock lead"></i><input class="form-control" id="password" name="password" type="password" placeholder="At least 8 characters" value="Passw0rd!23" readonly autocomplete="new-password"><button class="eye" type="button" disabled data-pass="password" aria-label="Show password"><i class="fa-solid fa-eye"></i></button><div class="invalid-feedback">Enter a password.</div></div>
+    </div>
+    <div class="mb-2">
+      <div class="form-check"><input class="form-check-input" type="checkbox" id="terms" checked disabled><label class="form-check-label" for="terms">I agree to the <a href="#" data-bs-toggle="modal" data-bs-target="#termsModal">Terms and Privacy Policy</a></label></div>
+      <div class="invalid-feedback">Accept the terms to continue.</div>
+    </div>
+    <button class="btn-th busy" type="button" disabled role="status"><i class="fa-solid fa-rotate fa-spin"></i> Creating account…</button>
+  </form>
+  <p class="switch">Already registered? <a href="../sign-in/login.html">Sign in</a></p>
+  <p class="secure"><i class="fa-solid fa-lock"></i> Secure sign-in · your data stays in your organization</p>
+  <div class="modal fade" id="termsModal" tabindex="-1" aria-labelledby="termsTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title" id="termsTitle">Terms and Privacy Policy</h2></div>
+      <div class="modal-body skel"><i style="width:100%"></i><i style="width:94%"></i><i style="width:97%"></i><i style="width:80%"></i><i style="width:96%"></i><i style="width:90%"></i><i style="width:60%"></i></div>
+      <div class="modal-footer"><button type="button" class="btn-th ghost sm" data-bs-dismiss="modal">Close</button><button type="button" class="btn-th sm" id="agreeBtn" data-bs-dismiss="modal">I agree</button></div>
+    </div></div>
+  </div>
+</div>
+</section>
+</main>
+<script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/registration.js"></script>
+</body>
+</html>

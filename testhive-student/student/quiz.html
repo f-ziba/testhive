@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selenium basics quiz · TestHive Academy</title>
+<link rel="icon" href="../assets/img/TestHive_iconmark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="../assets/vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/student.css">
+</head>
+<body class="app">
+<header class="topnav">
+  <div class="nav-in">
+    <a class="brand" href="dashboard.html"><img src="../assets/img/TestHive_iconmark.png" alt="">TestHive Academy</a>
+    <nav class="nav-links collapse" id="mainNav" aria-label="Main">
+      <a class="nav-link" href="dashboard.html"><i class="fa-solid fa-house"></i>Dashboard</a>
+      <a class="nav-link active" href="my-courses.html" aria-current="page"><i class="fa-regular fa-rectangle-list"></i>My Courses</a>
+      <a class="nav-link" href="tasks.html"><i class="fa-solid fa-list-check"></i>My Tasks</a>
+      <a class="nav-link" href="explore.html"><i class="fa-solid fa-magnifying-glass"></i>Explore Courses</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="bellwrap">
+        <button class="iconbtn" type="button" id="bellBtn" aria-label="Notifications" aria-expanded="false" aria-controls="bellMenu"><i class="fa-regular fa-bell"></i><span class="dot" aria-hidden="true"></span></button>
+        <div class="bellmenu" id="bellMenu" hidden>
+          <div class="bm-h"><b>Notifications</b><button type="button" class="linkbtn-sm" data-markall>Mark all as read</button></div>
+          <a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-paperclip"></i></span><div class="t"><b>Locator strategy report is due soon</b><span>Automation Testing · due Fri 13 Nov</span></div><time>2h ago</time></a>
+          <a class="nt unread" href="notifications.html"><span class="sq"><i class="fa-solid fa-check"></i></span><div class="t"><b>Your quiz was graded: 58%</b><span>Selenium basics quiz</span></div><time>Yesterday</time></a>
+          <a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-comment"></i></span><div class="t"><b>Tunde Adeyemi replied to your question</b><span>Automation Testing</span></div><time>Yesterday</time></a>
+          <a class="nt" href="notifications.html"><span class="sq"><i class="fa-regular fa-rectangle-list"></i></span><div class="t"><b>New lesson: Assertions and reporting</b><span>Automation Testing</span></div><time>Mon</time></a>
+          <div class="bm-f"><a href="notifications.html">View all notifications</a></div>
+        </div>
+      </div>
+      <a class="iconbtn sr-search" href="search.html" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <div class="userwrap">
+        <button class="who" type="button" id="userBtn" aria-label="Account menu" aria-expanded="false" aria-controls="userMenu"><span class="avatar">AO</span><span class="nm">Amaka</span><i class="fa-solid fa-chevron-down" style="font-size:9px"></i></button>
+        <div class="usermenu" id="userMenu" hidden>
+          <div class="um-h"><span class="avatar">AO</span><div><b>Amaka Obi</b><span>amaka.obi@example.com</span></div></div>
+          <a href="profile.html"><i class="fa-regular fa-user"></i>My Profile</a>
+          <a href="help.html"><i class="fa-regular fa-circle-question"></i>Help &amp; Support</a>
+          <div class="um-f"><a href="../sign-in/login.html"><i class="fa-solid fa-arrow-right-from-bracket"></i>Sign out</a></div>
+        </div>
+      </div>
+      <button class="iconbtn nav-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+<main class="dash" id="qz">
+<div class="wrap">
+
+<!-- Intro and rules (ST21) -->
+<div id="vIntro" class="qz-view">
+  <section class="card-th qz-intro">
+    <div class="qz-tags"><span class="qz-tag">Quiz</span><span class="qz-tag info">Automation Testing</span></div>
+    <h1>Selenium basics quiz</h1>
+    <p class="sub">Check what you learned in the Selenium module.</p>
+    <div class="qz-tiles">
+      <div class="qz-tile"><i class="fa-solid fa-list-ul"></i><div><b>10 questions</b><span>Multiple choice and true/false</span></div></div>
+      <div class="qz-tile"><i class="fa-solid fa-bullseye"></i><div><b>70% to pass</b><span>Passing score</span></div></div>
+      <div class="qz-tile"><i class="fa-solid fa-rotate"></i><div><b>2 attempts</b><span id="iUsed">1 used</span></div></div>
+    </div>
+    <div class="note-th"><i class="fa-solid fa-circle-info"></i>Your result is calculated once and saved. Submitting twice will not count twice.</div>
+    <button type="button" class="btn-th" id="startB"><i class="fa-regular fa-circle-play"></i> Start quiz</button>
+  </section>
+</div>
+
+<!-- Question (ST22, ST23, ST24, ST63, ST66) -->
+<div id="vQ" class="qz-view" hidden>
+  <div class="qz-head">
+    <div><p class="crumb"><a href="course.html">Automation Testing</a> / Selenium</p><h1>Selenium basics quiz</h1></div>
+    <div class="qz-hr"><span class="qz-pill warn" id="qTimer" hidden><i class="fa-regular fa-clock"></i> <span id="qTimeT">18:42</span> left</span><span class="qz-pill" id="qNum">Question 1 of 10</span><button type="button" class="qz-save" id="saveB">Save and exit</button></div>
+  </div>
+  <div class="prog qz-prog"><i id="qBar" style="width:10%"></i></div>
+  <div class="qz-grid">
+    <section class="card-th qz-card">
+      <div class="qz-ct"><span class="qz-tag" id="qType">Multiple choice</span><button type="button" class="qz-flag" id="flagB"><i class="fa-regular fa-flag"></i> Flag for review</button></div>
+      <h2 class="qz-q" id="qText"></h2>
+      <div class="qz-opts" id="qOpts" role="radiogroup" aria-label="Answers"></div>
+      <div class="lnav qz-nav"><button type="button" class="btn-th ghost sm" id="qPrev"><i class="fa-solid fa-chevron-left"></i> Previous</button><button type="button" class="btn-th sm" id="qNext"><i class="fa-solid fa-arrow-right"></i> <span>Next</span></button></div>
+    </section>
+    <aside class="qz-side">
+      <section class="card-th"><span class="label">Questions</span><div class="qz-pal" id="qPal"></div><div class="qz-leg"><span class="a"><i class="fa-solid fa-check"></i> Answered</span><span class="f" id="legF" hidden>Flagged</span></div></section>
+      <section class="card-th"><div class="kv"><span>Passing score</span><b>70%</b></div><div class="kv"><span>Attempts</span><b id="qAtt">1 of 2 used</b></div><div class="kv"><span>Results</span><b>Shown after submit</b></div></section>
+    </aside>
+  </div>
+</div>
+
+<!-- Review before submit (ST25) -->
+<div id="vRev" class="qz-view" hidden>
+  <div class="qz-head"><div><p class="crumb"><a href="course.html">Automation Testing</a> / Selenium</p><h1>Selenium basics quiz</h1></div>
+    <div class="qz-hr"><span class="qz-pill">Question 10 of 10</span><button type="button" class="qz-save" data-save>Save and exit</button></div></div>
+  <div class="prog qz-prog"><i style="width:100%"></i></div>
+  <div class="qz-grid">
+    <section class="card-th qz-card"><h2 class="qz-q">Review your answers</h2>
+      <div class="ban warn" id="revWarn"><i class="fa-solid fa-triangle-exclamation"></i><span></span></div>
+      <div class="tbl-w"><table class="tbl qt"><thead><tr><th>#</th><th>Question</th><th>Status</th></tr></thead><tbody id="revBody"></tbody></table></div>
+      <div class="lnav qz-nav"><button type="button" class="btn-th ghost sm" id="revBack"><i class="fa-solid fa-chevron-left"></i> Back to questions</button><button type="button" class="btn-th sm" id="revSubmit"><i class="fa-solid fa-check"></i> Submit quiz</button></div>
+    </section>
+    <aside class="qz-side">
+      <section class="card-th"><span class="label">Questions</span><div class="qz-pal" id="revPal"></div><div class="qz-leg"><span class="a"><i class="fa-solid fa-check"></i> Answered</span></div></section>
+      <section class="card-th"><div class="kv"><span>Passing score</span><b>70%</b></div><div class="kv"><span>Attempts</span><b class="qAtt">1 of 2 used</b></div><div class="kv"><span>Results</span><b>Shown after submit</b></div></section>
+    </aside>
+  </div>
+</div>
+
+<!-- Result (ST28, ST29) -->
+<div id="vRes" class="qz-view" hidden>
+  <h1>Quiz result</h1><p class="sub" id="rSub">Selenium basics quiz · submitted today 10:42</p>
+  <div class="qz-grid">
+    <div class="qz-lcol">
+      <section class="card-th qz-score">
+        <div class="ring" id="rRing"><span id="rPct">86%</span></div>
+        <div class="t"><span class="bdg ok" id="rBadge">Passed</span><h2 id="rHead">Great work, Amaka</h2><p id="rText"></p></div>
+        <a class="btn-th sm" id="rCta" href="course.html"><i class="fa-solid fa-arrow-right"></i> <span>Continue course</span></a>
+      </section>
+      <section class="card-th"><h2 class="ph">Answer review</h2><div class="tbl-w"><table class="tbl qt"><thead><tr><th>#</th><th>Question</th><th>Your answer</th><th>Result</th></tr></thead><tbody id="rBody"></tbody></table></div></section>
+    </div>
+    <aside class="qz-side">
+      <section class="card-th"><h2 class="ph">Summary</h2><div class="kv"><span>Score</span><b id="sScore">86%</b></div><div class="kv"><span>Correct</span><b id="sCorrect">9 of 10</b></div><div class="kv"><span>Attempt</span><b id="sAtt">1 of 2</b></div><div class="kv"><span>Time</span><b>14 min</b></div></section>
+      <button type="button" class="btn-th ghost sm qz-va" id="viewAns">View Answers</button>
+      <div class="ban warn qz-retake" id="rNote" hidden><i class="fa-solid fa-triangle-exclamation"></i><span>Review the Selenium module before retaking. A retake replaces nothing: both attempts stay on record.</span></div>
+    </aside>
+  </div>
+</div>
+
+<!-- Your answers (ST101) -->
+<div id="vAns" class="qz-view" hidden>
+  <div class="qz-head"><div><h1>Selenium basics quiz: your answers</h1><p class="sub" id="aSub">Attempt 1 · 58% · submitted 10 Nov</p></div><button type="button" class="btn-th ghost sm" id="aBack"><i class="fa-solid fa-chevron-left"></i> Back to result</button></div>
+  <div id="aList"></div>
+</div>
+
+<!-- Blocked and message pages (ST30, ST31, ST32, ST102) -->
+<div id="vBlk" class="qz-view" hidden>
+  <section class="card-th qz-blk"><div class="empty"><div class="sico" id="bIcon"><i class="fa-solid fa-rotate"></i></div><h2 id="bT"></h2><p id="bP"></p><div class="acts" id="bAct"></div></div></section>
+</div>
+
+</div>
+</main>
+
+<div class="modal fade" id="mSave" tabindex="-1" aria-labelledby="mSaveT" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header pb-0"><h2 class="modal-title" id="mSaveT">Save and exit?</h2></div>
+  <div class="modal-body"><p class="m-0" id="mSaveP">Your answers are saved. You can come back and carry on from question 3.</p></div>
+  <div class="modal-footer pt-0"><button type="button" class="btn-th ghost sm" data-bs-dismiss="modal">Keep working</button><button type="button" class="btn-th sm" id="mSaveYes">Save and exit</button></div>
+</div></div></div>
+<div class="modal fade" id="mSubmit" tabindex="-1" aria-labelledby="mSubT" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header pb-0"><h2 class="modal-title" id="mSubT">Submit your quiz?</h2></div>
+  <div class="modal-body"><p class="m-0" id="mSubP"></p></div>
+  <div class="modal-footer pt-0"><button type="button" class="btn-th ghost sm" data-bs-dismiss="modal">Keep working</button><button type="button" class="btn-th sm" id="mSubYes">Submit now</button></div>
+</div></div></div>
+<div class="modal fade" id="mResume" tabindex="-1" aria-labelledby="mResT" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header pb-0"><h2 class="modal-title" id="mResT">Resume your attempt?</h2></div>
+  <div class="modal-body"><p class="m-0" id="mResP"></p></div>
+  <div class="modal-footer pt-0"><button type="button" class="btn-th ghost sm" data-bs-dismiss="modal">Review rules</button><button type="button" class="btn-th sm" id="mResYes"><i class="fa-regular fa-circle-play"></i> <span>Resume at question 5</span></button></div>
+</div></div></div>
+<div class="modal fade" id="mTime" tabindex="-1" aria-labelledby="mTimeT" aria-hidden="true" data-bs-backdrop="static" data-bs-keyboard="false"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header pb-0"><h2 class="modal-title" id="mTimeT">Time is up</h2></div>
+  <div class="modal-body"><p class="m-0" id="mTimeP"></p></div>
+  <div class="modal-footer pt-0"><button type="button" class="btn-th sm" id="mTimeYes"><i class="fa-solid fa-chart-simple"></i> View result</button></div>
+</div></div></div>
+<div class="modal fade" id="mLeave" tabindex="-1" aria-labelledby="mLeaveT" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+  <div class="modal-header pb-0"><h2 class="modal-title" id="mLeaveT">Leave this quiz?</h2></div>
+  <div class="modal-body"><p class="m-0">Your answers are saved, but the attempt stays open. Come back to finish it.</p></div>
+  <div class="modal-footer pt-0"><button type="button" class="btn-th ghost sm" data-bs-dismiss="modal">Stay</button><button type="button" class="btn-th sm dark" id="mLeaveYes">Leave quiz</button></div>
+</div></div></div>
+<div class="toast-th" id="toast" role="status" aria-live="polite" hidden><i class="fa-solid fa-wifi"></i><span></span></div>
+<script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/student.js"></script>
+</body>
+</html>
